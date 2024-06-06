@@ -1,1 +1,1 @@
-Development by Huỳnh Trung Kiên & Ngô Minh Thuận - Supervisor: Mai Anh Thơ  
+@2024 Development by Huỳnh Trung Kiên & Ngô Minh Thuận - Supervisor: Mai Anh Thơ  
